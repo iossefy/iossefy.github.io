@@ -1,6 +1,7 @@
 
+      const tagId = "G-5NQGYLVFJT";
       const gtagScript = document.createElement('script');
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-5NQGYLVFJT';
+      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(tagId);
       gtagScript.defer = true;
       gtagScript.onload = () => {
         window.dataLayer = window.dataLayer || [];
@@ -8,12 +9,12 @@
           dataLayer.push(arguments);
         }
         gtag('js', new Date());
-        gtag('config', 'G-5NQGYLVFJT', { send_page_view: false });
+        gtag('config', tagId, { send_page_view: false });
         gtag('event', 'page_view', { page_title: document.title, page_location: location.href });
         document.addEventListener('nav', () => {
           gtag('event', 'page_view', { page_title: document.title, page_location: location.href });
         });
       };
-      
+
       document.head.appendChild(gtagScript);
     

@@ -6,65 +6,66 @@
       <description>Last 10 notes on Iossefy</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>blog</title>
-    <link>https://iossefy.github.io/blog/</link>
-    <guid>https://iossefy.github.io/blog/</guid>
+    <title>Malware Analysis</title>
+    <link>https://iossefy.github.io/tags/malware-analysis.html</link>
+    <guid>https://iossefy.github.io/tags/malware-analysis.html</guid>
+    <description><![CDATA[ A collection of technical reports exploring how malware operates. ]]></description>
+    <pubDate>Tue, 08 Sep 2026 20:20:07 GMT</pubDate>
+  </item><item>
+    <title>Suspected Kimsuky Activity: LNK Polyglot Downloader</title>
+    <link>https://iossefy.github.io/malware/kimsuky-lnk-pdf.html</link>
+    <guid>https://iossefy.github.io/malware/kimsuky-lnk-pdf.html</guid>
+    <description><![CDATA[ Analysis of a suspected Kimsuky LNK polyglot delivering a decoy PDF and XOR‑encrypted ZIP, RC4 exfil, and scheduled‑task persistence. ]]></description>
+    <pubDate>Thu, 23 Jul 2026 21:00:00 GMT</pubDate>
+  </item><item>
+    <title>Inside Remus Stealer: Obfuscation, Direct Syscalls, and Blockchain-Based C2</title>
+    <link>https://iossefy.github.io/malware/remus-stealer.html</link>
+    <guid>https://iossefy.github.io/malware/remus-stealer.html</guid>
+    <description><![CDATA[ Technical analysis of Remus Stealer, a Windows information stealer string obfuscation, direct syscalls, and Ethereum-based dead-drop infrastructure for resilient C2 operations. ]]></description>
+    <pubDate>Wed, 17 Jun 2026 18:00:00 GMT</pubDate>
+  </item><item>
+    <title>Threat Actor Profile: TeamPCP</title>
+    <link>https://iossefy.github.io/threat/teampcp.html</link>
+    <guid>https://iossefy.github.io/threat/teampcp.html</guid>
+    <description><![CDATA[ 
+TeamPCP is a threat actor linked to a coordinated campaign targeting the software supply chain through compromises of widely used open-source projects. The group deployed credential-stealing malware and used techniques such as credential harvesting, Kubernetes lateral movement, and audio steganography to reduce detection. Leveraging stolen credentials, TeamPCP expanded operations across ecosystems like npm and PyPI with a self-propagating malware strain referred to as CanisterWorm. ]]></description>
+    <pubDate>Thu, 11 Jun 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Analysis of a Multi-Stage JScript Dropper Delivering Remcos RAT</title>
+    <link>https://iossefy.github.io/malware/remcosrat-js-dropper.html</link>
+    <guid>https://iossefy.github.io/malware/remcosrat-js-dropper.html</guid>
+    <description><![CDATA[ Technical analysis of a multi-stage JScript dropper delivering Remcos RAT via PowerShell, ConfuserEx obfuscation, process hollowing, and DNS C2. ]]></description>
+    <pubDate>Mon, 01 Jun 2026 12:20:00 GMT</pubDate>
+  </item><item>
+    <title>Posts</title>
+    <link>https://iossefy.github.io/blog/en/index.html</link>
+    <guid>https://iossefy.github.io/blog/en/index.html</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
+    <pubDate>Sat, 30 May 2026 18:32:23 GMT</pubDate>
+  </item><item>
+    <title>Iossefy</title>
+    <link>https://iossefy.github.io/</link>
+    <guid>https://iossefy.github.io/</guid>
+    <description><![CDATA[  My name is iossefy. I ♥ open source. ]]></description>
+    <pubDate>Sat, 30 May 2026 18:32:23 GMT</pubDate>
   </item><item>
     <title>ctf</title>
-    <link>https://iossefy.github.io/ctf/</link>
-    <guid>https://iossefy.github.io/ctf/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
+    <link>https://iossefy.github.io/tags/ctf.html</link>
+    <guid>https://iossefy.github.io/tags/ctf.html</guid>
+    <description><![CDATA[ A collection of CTF writeups documenting attack surfaces, exploitation chains, and defensive insights. ]]></description>
+    <pubDate>Sat, 30 May 2026 18:32:23 GMT</pubDate>
   </item><item>
-    <title>malware</title>
-    <link>https://iossefy.github.io/malware/</link>
-    <guid>https://iossefy.github.io/malware/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
+    <title>[Pwn College] V8 Exploitation</title>
+    <link>https://iossefy.github.io/ctf/pwn-college-v8-exploitation-part-1.html</link>
+    <guid>https://iossefy.github.io/ctf/pwn-college-v8-exploitation-part-1.html</guid>
+    <description><![CDATA[  This is my notes solving Pwn.College v8 exploitation module. ]]></description>
+    <pubDate>Sun, 12 Apr 2026 18:06:00 GMT</pubDate>
   </item><item>
-    <title>threat</title>
-    <link>https://iossefy.github.io/threat/</link>
-    <guid>https://iossefy.github.io/threat/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
-  </item><item>
-    <title>misc</title>
-    <link>https://iossefy.github.io/tags/misc</link>
-    <guid>https://iossefy.github.io/tags/misc</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
-  </item><item>
-    <title>web-security</title>
-    <link>https://iossefy.github.io/tags/web-security</link>
-    <guid>https://iossefy.github.io/tags/web-security</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
-  </item><item>
-    <title>sql-injection</title>
-    <link>https://iossefy.github.io/tags/sql-injection</link>
-    <guid>https://iossefy.github.io/tags/sql-injection</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
-  </item><item>
-    <title>shellcode</title>
-    <link>https://iossefy.github.io/tags/shellcode</link>
-    <guid>https://iossefy.github.io/tags/shellcode</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
-  </item><item>
-    <title>browser-exploitation</title>
-    <link>https://iossefy.github.io/tags/browser-exploitation</link>
-    <guid>https://iossefy.github.io/tags/browser-exploitation</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
-  </item><item>
-    <title>pwn</title>
-    <link>https://iossefy.github.io/tags/pwn</link>
-    <guid>https://iossefy.github.io/tags/pwn</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sat, 07 Nov 2026 22:47:36 GMT</pubDate>
+    <title>Shellcode 101: The notes i wish existed when i started learning shellcode</title>
+    <link>https://iossefy.github.io/blog/en/shellcode-notes.html</link>
+    <guid>https://iossefy.github.io/blog/en/shellcode-notes.html</guid>
+    <description><![CDATA[ I have faith of who ever reading this article is not a layman, you are probably familiar with CTFs, overflowed the buffer and smashed the stack once, and knowing what you are getting your self into. ]]></description>
+    <pubDate>Sun, 28 Sep 2025 09:00:00 GMT</pubDate>
   </item>
     </channel>
   </rss>
